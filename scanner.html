@@ -312,17 +312,18 @@
     </div>
     <div class="bottom-nav">
 
-    <div class="nav-item active">
+ <div class="nav-item active" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
         <span>🏠</span>
         <p>Home</p>
     </div>
 
-    <div class="nav-item">
+   <div class="nav-item" onclick="document.getElementById('scanBtn').scrollIntoView({behavior:'smooth'})">
         <span>📊</span>
         <p>Scanner</p>
-    </div>
+   </div>
 
-    <div class="nav-item">
+
+    <div class="nav-item" onclick="window.location.href='news.html'">
         <span>📰</span>
         <p>News</p>
     </div>
@@ -332,11 +333,11 @@
         <p>Alerts</p>
     </div>
 
-    <div class="nav-item">
+    <div class="nav-item" onclick="window.location.href='dashboard.html'">
         <span>👤</span>
         <p>Profile</p>
     </div>
-
+       
 </div>
 
 <script>
