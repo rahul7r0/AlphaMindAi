@@ -383,14 +383,18 @@ window.AlphaMindChart = {
         if (!candleSeries) {
             initAlphaMindChart();
         }
+        // जब तक असली कैंडल्स न आएं, तब तक इंतज़ार करें
+        if (!data || data.length === 0) return;
+
         candleSeries.setData(data);
 
+        // सिर्फ़ पहली बार असली कैंडल्स आने पर ही चार्ट फिट करें
         if (isFirstChartLoad) {
             chart.timeScale().fitContent();
             isFirstChartLoad = false;
-      
-  }
-    
+  
+      }
+    }
 };
 
 window.addEventListener("load", initAlphaMindChart);
