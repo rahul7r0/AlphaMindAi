@@ -376,19 +376,21 @@ function initAlphaMindChart() {
     });
 }
 
+let isFirstChartLoad = true;
+
 window.AlphaMindChart = {
-
     setData: function(data) {
-
         if (!candleSeries) {
             initAlphaMindChart();
         }
-
         candleSeries.setData(data);
 
-        chart.timeScale().fitContent();
-    }
-
+        if (isFirstChartLoad) {
+            chart.timeScale().fitContent();
+            isFirstChartLoad = false;
+      
+  }
+    
 };
 
 window.addEventListener("load", initAlphaMindChart);
